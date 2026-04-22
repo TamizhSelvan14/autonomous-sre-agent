@@ -1,0 +1,4 @@
+2026-04-22T14:01:01Z checkout-api ERROR request timed out waiting for db connection pool
+2026-04-22T14:01:03Z checkout-api WARN retries exhausted for payment confirmation request
+2026-04-22T14:01:06Z checkout-api ERROR downstream timeout calling payment-provider adapter
+2026-04-22T14:01:09Z checkout-api INFO rolling error budget burn rate is above threshold

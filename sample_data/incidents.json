@@ -1,0 +1,20 @@
+[
+  {
+    "title": "checkout-api latency spike caused by database connection exhaustion",
+    "summary": "The checkout API experienced a sustained p95 latency increase and a concurrent 5xx spike when the connection pool reached saturation.",
+    "resolution": [
+      "Scaled service replicas from 8 to 16",
+      "Reduced background reconciliation traffic",
+      "Restarted unhealthy pods after pool reset"
+    ]
+  },
+  {
+    "title": "payment confirmation failures after deploy",
+    "summary": "A recent deploy introduced a regression in request retry handling, causing timeouts and elevated 5xx responses.",
+    "resolution": [
+      "Rolled back the deployment",
+      "Disabled new retry policy",
+      "Validated request success rates before re-enable"
+    ]
+  }
+]

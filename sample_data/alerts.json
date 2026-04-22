@@ -1,0 +1,14 @@
+[
+  {
+    "name": "HighCPUUsage",
+    "severity": "critical",
+    "service": "checkout-api",
+    "description": "CPU usage exceeded 92% for 10 minutes on checkout-api pods"
+  },
+  {
+    "name": "ErrorRateSpike",
+    "severity": "high",
+    "service": "checkout-api",
+    "description": "5xx error rate crossed 8% on /payments/confirm"
+  }
+]

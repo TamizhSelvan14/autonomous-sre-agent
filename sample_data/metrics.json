@@ -1,0 +1,10 @@
+[
+  {
+    "service": "checkout-api",
+    "cpu_percent": 92.3,
+    "memory_percent": 74.1,
+    "error_rate": 0.083,
+    "p95_latency_ms": 1640.0,
+    "database_connections": 212
+  }
+]
